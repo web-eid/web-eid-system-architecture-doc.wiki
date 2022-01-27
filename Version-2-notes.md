@@ -18,5 +18,10 @@ In version 1, the generated challenge nonces were stored in a JSR107 compatible 
 
 Detailed overview of the changes and upgrade instructions are available [here](https://github.com/web-eid/web-eid-authtoken-validation-java/blob/main/README.md#upgrading-from-version-1-to-version-2).
 
-## `web-eid-webextension`, `web-eid-app` and `
+## `web-eid-app`, `web-eid-webextension` and `web-eid-spring-boot-example` changes
 
+`web-eid-app` outputs the authentication token in the new version 2 format.
+
+`web-eid-webextension` has been updated to adapt to changes in `web-eid.js` and to the new version 2 format.
+
+`web-eid-spring-boot-example` has been updated to adapt to changes in `web-eid.js` and in `web-eid-authtoken-validation-java`
