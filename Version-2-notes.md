@@ -6,7 +6,7 @@ In `web-eid.js` API version 1, the `authenticate()` and `sign()` functions took 
 
 To mitigate the CORS vulnerability in Firefox, the `web-eid.js` API version 2 no longer handles network requests internally; the website developer is expected to perform the requests instead.
 
-Upgrade instructions are available [here](https://github.com/web-eid/web-eid.js/blob/main/README.md#upgrading-from-version-1-to-version-2).
+Detailed overview of the changes and upgrade instructions are available [here](https://github.com/web-eid/web-eid.js/blob/main/README.md#upgrading-from-version-1-to-version-2).
 
 ## `web-eid-authtoken-validation-java` changes
 
