@@ -10,7 +10,7 @@ Full analysis of the format change is available in [this article](https://web-ei
 
 In `web-eid.js` API version 1, the `authenticate()` and `sign()` functions took URLs as parameters and the network requests to the website back end were performed inside the extension. This had many benefits, including reduced surface for XSS attacks, additional internal security checks and control over the interaction flow with the user. However, the network requests indirectly caused a Cross-Origin Resource Sharing (CORS) vulnerability in Firefox.
 
-To mitigate the CORS vulnerability in Firefox, the `web-eid.js` API version 2 no longer handles network requests internally; the website developer is expected to perform the requests instead.
+To mitigate the CORS vulnerability in Firefox, the `web-eid.js` API version 2 no longer handles network requests internally, the website developer is expected to perform the requests instead.
 
 Detailed overview of the changes and upgrade instructions are available [here](https://github.com/web-eid/web-eid.js/blob/main/README.md#upgrading-from-version-1-to-version-2).
 
