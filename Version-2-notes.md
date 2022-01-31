@@ -24,6 +24,6 @@ Detailed overview of the changes and upgrade instructions are available [here](h
 
 `web-eid-app` outputs the authentication token in the new version 2 format.
 
-`web-eid-webextension` has been updated to adapt to changes in `web-eid.js` and to the new version 2 format.
+`web-eid-webextension` has been adapted to changes in `web-eid.js` and to the new version 2 format.
 
-`web-eid-spring-boot-example` has been updated to adapt to changes in `web-eid.js` and in `web-eid-authtoken-validation-java` library.
+`web-eid-spring-boot-example` has been adapted to changes in `web-eid.js` and in `web-eid-authtoken-validation-java` library.
